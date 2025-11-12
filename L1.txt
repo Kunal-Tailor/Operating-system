@@ -1,0 +1,73 @@
+#!/bin/bash
+while true
+do
+echo "Enter two numbers"
+read a
+read b
+echo "Enter your choice"
+echo "1. Addition"
+echo "2. Subtraction"
+echo "3. Multiplication"
+echo "4. Division"
+echo "5. Exit"
+read ch
+case $ch in
+1)res=echo $a + $b | bc
+;;
+
+ 
+
+1
+
+2)res=`echo $a
+
+- $b | bc`
+
+;;
+3)res=`echo $a
+
+\ * $b | bc`
+
+;;
+4)res=echo "scale=2; $a / $b" | bc
+;;
+5)echo "Exiting" break
+;;
+*)echo "Invalid chioce"
+;;
+esac
+if
+[ "$ch"
+-ge
+1
+] &&
+[ "$ch"
+-le
+4 ]; then
+
+echo "Result : $res"
+fi
+echo
+" ---
+"
+done
+
+#!/bin/bash
+var1=BASHSHELLSCRIPTING
+echo $var1 | tr '[A
+-Z]' '[a
+-z]'
+var2=bashshellscripting
+echo $var2 | tr '[a
+-z]' '[A
+-Z]'
+
+var3=bashshell
+var4=${var3^}
+echo $var4
+var5=bashshell
+var6=${var5^^[ade]}
+echo $var6
+var7=SURENDRAKUMAR
+var8=${var7^}
+echo $var8
